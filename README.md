@@ -1,3 +1,7 @@
+<img width="720" height="649" alt="1000319392" src="https://github.com/user-attachments/assets/ade09f26-fc5b-4bb0-b04d-95efaa0eee22" />
+<img width="720" height="750" alt="1000319491" src="https://github.com/user-attachments/assets/9d20edd3-13f7-44de-aa7c-12933b2d8ef9" />
+<img width="720" height="960" alt="1000319494" src="https://github.com/user-attachments/assets/20a06851-eeab-464b-93f0-eaf9a4dc9d67" />
+<img width="720" height="1065" alt="1000319496" src="https://github.com/user-attachments/assets/e9b53886-efcd-405b-9cc5-7c60e4f6353f" />
 # 📚 LitReader
 
 > Read light novels and web novels from across the web — all in one place.
